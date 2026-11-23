@@ -1,0 +1,12 @@
+# Building the data files and the Python reference (not needed to use the package). Python 3.13, Windows/Linux:
+#   python -m venv .venv && .venv/bin/pip install --index-url https://download.pytorch.org/whl/cpu torch==2.15.0
+#   .venv/bin/pip install --only-binary=:all: -r scripts/requirements.txt
+#   .venv/bin/pip install --no-deps "misaki @ git+https://github.com/hexgrad/misaki@fba1236595f2d2bf21d414ba6e57d25256afada3"
+# misaki is installed without dependencies ([en] would build spaCy from source); fba1236 = 0.9.4 + the BART fallback,
+# which is not on PyPI.
+spacy==3.8.18
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+num2words==0.5.14
+transformers==5.23.0
+regex
+addict

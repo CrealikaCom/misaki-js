@@ -1,0 +1,8 @@
+# scripts/asr_check.py only, on top of requirements.txt. The kokoro Python package imports misaki.espeak, which pulls
+# phonemizer-fork and espeakng-loader (GPL-3.0): a local evaluation tool, never part of the package.
+kokoro==0.7.16
+phonemizer-fork
+espeakng-loader
+faster-whisper==1.2.1
+jiwer==4.0.0
+scipy

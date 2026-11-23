@@ -1,0 +1,108 @@
+Hello, world! This is a test of the new phonemizer.
+I read the book yesterday, and now I read a new one every week.
+Please read the instructions before you start.
+She has read every article about the record-breaking flight.
+They will record the album in May; the record will be released in June.
+We live in a small town, but the concert was broadcast live.
+The lead singer was poisoned by lead in the water pipes.
+A tear rolled down her cheek as she watched him tear the letter.
+The wind was strong, so we had to wind the rope around the post.
+He wound the bandage around the wound on his arm.
+Close the door, please; the store is close to the station.
+We must protest the decision, said the leader of the protest.
+They refuse to collect the refuse on Sundays.
+The soldier decided to desert his troops in the desert.
+Can you present the present to her before the party?
+I object to that object being placed on my desk.
+The content of the report left everyone content.
+He used to play the piano, but now he uses a used guitar.
+It's an honor to meet an MBA graduate at the FBI headquarters.
+The U.S. economy grew by 2.5% in 2023, according to the IMF.
+NASA launched the Artemis mission on November 16, 2022.
+The meeting starts at 3:30 p.m. and ends at 5 o'clock.
+In 1984, Orwell's novel felt more relevant than ever; by the 1990s it was a classic.
+She was born on the 21st of March, 2001, and graduated on the 3rd.
+The ticket costs $25.50, or about £20 or €23.
+He paid $1,000,000 for the painting and $3.99 for the frame.
+The temperature dropped to -15 degrees overnight.
+About 7.5 billion people live on Earth, and 0.5 percent of them are scientists.
+Call me at 555-0123 or email support@example.com for help.
+Visit https://www.example.org/docs for more information.
+Mr. Smith and Dr. Jones met Mrs. Brown at 10 Downing St.
+The CEO of OpenAI spoke with the BBC about AI safety.
+COVID-19 changed how we work; many people now use Zoom and Slack.
+My new iPhone takes 4K video and supports 5G networks.
+The MP3 file was 3.2 MB, and the WAV file was 30 MB.
+World War II ended in 1945, and Henry VIII ruled England in the 16th century.
+Tchaikovsky, Dostoevsky and Shostakovich are famous Russian names.
+Nguyen, Xiaoming, Siobhan and Aoife were in the same class.
+Kokoro is a small text-to-speech model with 82 million parameters.
+"Don't do that!" she shouted. "I can't believe you'd even try."
+We'll see what they've done, and whether it's what we'd hoped for.
+The well-known, state-of-the-art, user-friendly app crashed again.
+Wait... what? Are you serious — really serious?
+THIS IS A VERY IMPORTANT MESSAGE, PLEASE READ IT CAREFULLY.
+I am going to the store to buy an apple, an orange and a banana.
+The quick brown fox jumps over the lazy dog.
+Their 2nd and 3rd attempts failed, but the 4th succeeded.
+Chapter 12 begins on page 245, right after figure 3.
+In the 1800s, the population was only 1,234 people.
+She ran 26.2 miles in 3 hours and 15 minutes.
+The recipe calls for 2 cups of flour and 1/2 cup of sugar.
+His score was 98 out of 100, the best in the class of '99.
+The Beatles' first album came out in 1963.
+I'd like a cup o' tea, ma'am.
+They're going to have to re-evaluate the co-operation agreement.
+Photosynthesis converts carbon dioxide and water into glucose and oxygen.
+The algorithm's complexity is O(n log n) in the average case.
+He's an entrepreneur, a philanthropist and a self-described nerd.
+Supercalifragilisticexpialidocious is a very long word.
+Bob's café served crème brûlée and jalapeño poppers.
+The minute details mattered more than the minute hand.
+He will conduct the orchestra; his conduct was exemplary.
+The contract was signed, and the muscles began to contract.
+Prices increase every year; the increase was 4 percent.
+They had to permit the construction without a permit.
+Farmers produce fresh produce for the local market.
+The invalid entered an invalid password three times.
+She took a bow, then tied a bow in her hair.
+The dove dove into the bushes.
+Does he know where the does and the bucks graze?
+Lives were saved, and everyone lives happily now.
+I have 3 cats, 2 dogs and 1 parrot.
+The year 2000 was a leap year, unlike 1900 or 2100.
+Flight BA2490 departs from Gate 7B at 06:45.
+The project's budget is 12 million dollars for FY2025.
+Elon Musk's SpaceX and Jeff Bezos's Blue Origin compete for contracts.
+Ms. Garcia lives at 742 Evergreen Terrace, Springfield.
+The Wi-Fi password is on the back of the router.
+St. Petersburg and Mt. Everest are popular destinations.
+Vitamin B12 and omega-3 fatty acids are good for your health.
+To be, or not to be: that is the question.
+It was the best of times, it was the worst of times.
+Call me Ishmael.
+The tsunami hit the coast at 4 a.m. local time.
+They sang "Happy Birthday" in English, French and German.
+He scored a hat-trick in the 90th minute.
+Twenty-five years ago, the Internet was still new.
+UNESCO, NATO and the UN are international organizations.
+The Ph.D. student presented her thesis at MIT.
+Use the URL bar, not the search box.
+Our ETA is 8 PM, give or take an hour.
+We spent ¥5000 on souvenirs in Tokyo.
+The 1st-place winner received a $500 gift card.
+He typed rm -rf by mistake and lost everything.
+The ratio is 3:2, and the odds are 10 to 1.
+The jury's verdict: not guilty.
+Hmm, I'm not sure, but I think so.
+Yeah, okay, sure, whatever you say.
+Gonna grab a coffee, wanna come?
+The cat's whiskers twitched as it watched the mice's nest.
+Children's toys and women's shoes are on the second floor.
+JavaScript, TypeScript and WebAssembly run in the browser.
+The GPU renders 60 frames per second at 1080p.
+Her email was jane.doe@university.edu, not jane_doe.
+Sam & Dave played at the club last night.
+Add 5 + 3 to get 8, and 10% of 50 is 5.
+The 747 landed safely despite the storm.
+In Q3, revenue rose 15% year-over-year.

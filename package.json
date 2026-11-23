@@ -1,0 +1,45 @@
+{
+  "name": "misaki-js",
+  "version": "0.1.0",
+  "description": "English G2P for Kokoro TTS in JavaScript: a port of misaki with no eSpeak and no GPL code, for browsers and Node.js",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "node": "./src/node.js",
+      "default": "./src/index.js"
+    },
+    "./data/*": "./data/*"
+  },
+  "files": [
+    "src",
+    "data",
+    "licenses",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "g2p",
+    "phonemizer",
+    "grapheme-to-phoneme",
+    "kokoro",
+    "misaki",
+    "tts",
+    "text-to-speech",
+    "english",
+    "ipa"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CrealikaCom/misaki-js.git"
+  },
+  "homepage": "https://github.com/CrealikaCom/misaki-js#readme",
+  "bugs": "https://github.com/CrealikaCom/misaki-js/issues"
+}
