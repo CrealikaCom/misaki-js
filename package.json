@@ -1,13 +1,17 @@
 {
   "name": "misaki-js",
-  "version": "0.1.0",
-  "description": "English G2P for Kokoro TTS in JavaScript: a port of misaki with no eSpeak and no GPL code, for browsers and Node.js",
+  "version": "0.2.0",
+  "description": "G2P for Kokoro TTS in JavaScript: English and experimental Spanish for browsers and Node.js, without eSpeak or GPL code",
   "license": "Apache-2.0",
   "type": "module",
   "exports": {
     ".": {
       "node": "./src/node.js",
       "default": "./src/index.js"
+    },
+    "./es": {
+      "node": "./src/es-node.js",
+      "default": "./src/es.js"
     },
     "./data/*": "./data/*"
   },
@@ -17,6 +21,7 @@
     "licenses",
     "LICENSE",
     "NOTICE",
+    "ES-EXPERIMENT.md",
     "THIRD_PARTY_NOTICES.md"
   ],
   "engines": {
@@ -34,6 +39,7 @@
     "tts",
     "text-to-speech",
     "english",
+    "spanish",
     "ipa"
   ],
   "repository": {

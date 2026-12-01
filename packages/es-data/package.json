@@ -1,0 +1,9 @@
+{
+  "name": "misaki-js-es-data",
+  "version": "0.1.0",
+  "description": "Spanish Protophone weights for the experimental misaki-js Spanish G2P",
+  "license": "MIT",
+  "exports": { "./model": "./es-protophone.bin" },
+  "files": ["es-protophone.bin", "LICENSE", "README.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/CrealikaCom/misaki-js.git", "directory": "packages/es-data" }
+}
