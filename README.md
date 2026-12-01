@@ -1,23 +1,5 @@
 # misaki-js
 
-**Spanish is experimental and not ready for publication.** The current work,
-evaluation procedure and limitations are documented in [ES-EXPERIMENT.md](ES-EXPERIMENT.md).
-
-For local evaluation, the separate export loads the Spanish model on demand:
-
-```js
-import { fromUrl } from 'misaki-js/es';
-const spanish = await fromUrl('/static/misaki-js-es-data/es-protophone.bin');
-console.log(spanish('¡Hola, mundo!'));
-```
-
-In Node.js, install both `misaki-js` and `misaki-js-es-data`; then
-`import { fromDir } from 'misaki-js/es'` loads the optional data package by
-default. Pass a directory to `fromDir` to use your own copy. Separating the
-weights means English-only npm installations do not download them. Inputs with
-unimplemented numeric or symbol formats throw an error rather than being
-silently skipped.
-
 English grapheme-to-phoneme (G2P) conversion for [Kokoro TTS](https://huggingface.co/hexgrad/Kokoro-82M) in pure
 JavaScript: a port of [misaki](https://github.com/hexgrad/misaki), the G2P by Kokoro's author, that runs in
 browsers and Node.js with **no eSpeak NG and no GPL code**.
@@ -144,6 +126,36 @@ acronyms better than eSpeak; it reads rare names worse (Nguyen, Aoife), as that 
 ```sh
 npm test
 ```
+
+## Spanish support
+
+Experimental support for Spanish as spoken in Spain (`es-ES`) is available through
+`misaki-js/es`. The module loads the Spanish model on demand. The evaluation and
+known limitations are documented in [ES-EXPERIMENT.md](ES-EXPERIMENT.md).
+
+### Browser
+
+```js
+import { fromUrl } from 'misaki-js/es';
+const spanish = await fromUrl('/static/misaki-js-es-data/es-protophone.bin');
+console.log(spanish('¡Hola, mundo!'));
+```
+
+### Node.js
+
+```sh
+npm install misaki-js misaki-js-es-data
+```
+
+```js
+import { fromDir } from 'misaki-js/es';
+const spanish = await fromDir();
+console.log(spanish('¡Hola, mundo!'));
+```
+
+The optional `misaki-js-es-data` package contains the Spanish model weights.
+Pass a directory to `fromDir` to use your own copy. Unsupported numeric or symbol
+formats raise an error.
 
 ## License
 
